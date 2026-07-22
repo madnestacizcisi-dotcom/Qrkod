@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-web-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Web Bot with QR login, typing effect, persistent session",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode": "^1.5.3",
+    "fs-extra": "^11.2.0"
+  }
+}
